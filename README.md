@@ -8,19 +8,20 @@ The latest version of main branch is automatically built with Github Actions and
 
 ## Improvements on previous versions
 
-* Better graphics!
-* Animations!
-* Web compatability!
+- Better graphics!
+- Animations!
+- Web compatibility!
 
 ## Features which require improvement
 
-* Audio
-* UI and menus
-* Win and lose screens
+- Audio
+- UI and menus
+- Win and lose screens
 
 ## Features not yet complete
 
-* Leaderboard
-* Different grid sizes / difficulties
+- Leaderboard
+- Settings menu
+- Pausing
 
 More information on features requiring work can be found on the [issues page](https://github.com/marleysudbury/minesweeper-godot/issues).
