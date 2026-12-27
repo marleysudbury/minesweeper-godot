@@ -140,7 +140,6 @@ func start_game():
 	$Clock/Counter.reset()
 	$Clock/Counter2.reset()
 	$Clock/Counter3.reset()
-	#$Grid.set_dimensions(9,9)
 	$Grid.create_tiles()
 	$MenuBackground.visible = false
 	$GameMenu.visible = false
@@ -170,9 +169,6 @@ func _on_explosions():
 		# Trigger small explosions
 		if not tile.flagged and tile.mine and not tile.find_child("ExplosionTexture").visible:
 			tile.find_child("ExplosionTimer").start()
-			#shake_factor += 1
-			#$Camera2D.add_trauma(0.2)
-	#$Camera2D.shake()
 
 
 func check_win():

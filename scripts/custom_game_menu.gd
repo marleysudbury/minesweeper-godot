@@ -1,8 +1,5 @@
 extends Control
 
-#if rows < 9 or rows > 16 or 
-#cols < 9 or cols > 16 or
-#mines < 1 or mines > rows*cols-1:
 @export var min_rows: int = 9
 @export var max_rows: int = 16
 @export var min_cols: int = 9
@@ -18,19 +15,12 @@ func _ready():
 
 func _on_columns_value_changed(new_value: float) -> void:
 	var rows = $Values/Rows.value
-	#if (not $Values/Mines.is_node_ready()):
-	#	await $Values/Mines.ready
-	#	
-	#	$Values/Mines.set_maximum(new_value*rows-1)
 	if ($Values/Mines.is_node_ready()):
 		$Values/Mines.set_maximum(new_value*rows-1)
 
 
 func _on_rows_value_changed(new_value: float) -> void:
 	var cols = $Values/Columns.value
-	#if (not $Values/Mines.is_node_ready()):
-	#	await $Values/Mines.ready
-	#$Values/Mines.set_maximum(new_value*cols-1)
 	
 	if ($Values/Mines.is_node_ready()):
 		$Values/Mines.set_maximum(new_value*cols-1)

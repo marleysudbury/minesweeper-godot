@@ -102,9 +102,6 @@ func start_game(mode):
 		mines = 99
 		scale_factor = 1.0
 	elif mode == "CUSTOM":
-		#rows = int(get_node("../CustomGameMenu/TextBoxes/RowText").text)
-		#cols = int(get_node("../CustomGameMenu/TextBoxes/ColText").text)
-		#mines = int(get_node("../CustomGameMenu/TextBoxes/MineText").text)
 		rows = int(get_node("../CustomGameMenu/Values/Rows").value)
 		cols = int(get_node("../CustomGameMenu/Values/Columns").value)
 		mines = int(get_node("../CustomGameMenu/Values/Mines").value)
