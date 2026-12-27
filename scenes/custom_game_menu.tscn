@@ -14,32 +14,36 @@ grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme = ExtResource("1_wilx1")
+script = ExtResource("2_guxhl")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
-visible = false
-layout_mode = 0
-
-[node name="TextBoxes" type="VBoxContainer" parent="."]
+[node name="Values" type="VBoxContainer" parent="." unique_id=1091255353]
 layout_mode = 0
 offset_right = 164.0
-offset_bottom = 115.0
+offset_bottom = 136.0
 theme_override_constants/separation = 3
 
-[node name="Label" type="Label" parent="TextBoxes"]
+[node name="Label" type="Label" parent="Values" unique_id=1301494037]
 layout_mode = 2
 text = "SET CUSTOM VARIABLES"
 
-[node name="ColText" type="TextEdit" parent="TextBoxes"]
+[node name="Columns" parent="Values" unique_id=2094898567 instance=ExtResource("3_gjtjx")]
 layout_mode = 2
 size_flags_vertical = 3
-placeholder_text = "Number of columns"
+minimum = 9.0
+maximum = 16.0
+label = "Columns"
 
-[node name="RowText" type="TextEdit" parent="TextBoxes"]
+[node name="Rows" parent="Values" unique_id=1161147366 instance=ExtResource("3_gjtjx")]
 layout_mode = 2
 size_flags_vertical = 3
-placeholder_text = "Number of rows"
+minimum = 9.0
+maximum = 16.0
+label = "Rows"
 
-[node name="MineText" type="TextEdit" parent="TextBoxes"]
+[node name="Mines" parent="Values" unique_id=5541070 instance=ExtResource("3_gjtjx")]
 layout_mode = 2
 size_flags_vertical = 3
-placeholder_text = "Number of mines"
+label = "Mines"
+
+[connection signal="value_changed" from="Values/Columns" to="." method="_on_columns_value_changed"]
+[connection signal="value_changed" from="Values/Rows" to="." method="_on_rows_value_changed"]

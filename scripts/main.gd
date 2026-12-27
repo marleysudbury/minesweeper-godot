@@ -45,11 +45,9 @@ func _input(event):
 				mines_remaining += 1
 			if tile.flagged or tile.question:
 				# Set mine counter
-				print(mines_remaining)
 				var units = (mines_remaining % 10)
 				var tens = ((mines_remaining % 100) - units) / 10
 				var hundreds = ((mines_remaining % 1000) - tens - units) / 100
-				print(hundreds, tens, units)
 				get_node("Minecounter/MCounter").go_to_animate(units, 3)
 				get_node("Minecounter/MCounter2").go_to_animate(tens, 3)
 				get_node("Minecounter/MCounter3").go_to_animate(hundreds, 3)
@@ -205,7 +203,6 @@ func _on_recursive_timer_timeout():
 
 func _on_game_timer_timeout() -> void:
 	$Clock/Counter.count_up()
-	print("beep")
 	$GameTimer.start()
 
 

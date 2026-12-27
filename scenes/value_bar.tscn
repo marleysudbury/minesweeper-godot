@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://brs3cgf78kvul"]
+
+[ext_resource type="Script" uid="uid://cfl48jhrx43hy" path="res://scripts/value_bar.gd" id="1_s7myu"]
+
+[node name="ValueBar" type="Control" unique_id=2094898567]
+propagate_maximum_size = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s7myu")
+
+[node name="Stack" type="VBoxContainer" parent="." unique_id=1046567748]
+layout_mode = 0
+offset_right = 167.0
+offset_bottom = 70.0
+
+[node name="Label" type="Label" parent="Stack" unique_id=468695934]
+layout_mode = 2
+text = "Example"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Stack" unique_id=399077676]
+layout_mode = 2
+
+[node name="HSlider" type="HSlider" parent="Stack/HBoxContainer" unique_id=347325574]
+layout_mode = 2
+size_flags_horizontal = 19
+
+[node name="SpinBox" type="SpinBox" parent="Stack/HBoxContainer" unique_id=1503395048]
+custom_maximum_size = Vector2(200, -1)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 8
+
+[connection signal="value_changed" from="Stack/HBoxContainer/HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="Stack/HBoxContainer/SpinBox" to="." method="_on_spin_box_value_changed"]
