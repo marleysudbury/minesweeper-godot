@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://pvrgrv7w5asj"]
+[gd_scene format=3 uid="uid://pvrgrv7w5asj"]
 
 [ext_resource type="Script" uid="uid://cxvac44s7xxo5" path="res://scripts/main.gd" id="1_fwbb1"]
 [ext_resource type="PackedScene" uid="uid://kukoxby030re" path="res://scenes/grid.tscn" id="2_2ufes"]
@@ -16,17 +16,17 @@
 [ext_resource type="AudioStream" uid="uid://ccuhtj41wsvw2" path="res://assets/sounds/explosion.wav" id="11_npotk"]
 [ext_resource type="PackedScene" uid="uid://cucj0lwh3vwfu" path="res://scenes/counter.tscn" id="14_a8y0u"]
 
-[node name="Main" type="Node"]
+[node name="Main" type="Node" unique_id=1930832045]
 script = ExtResource("1_fwbb1")
 
-[node name="GameManager" parent="." instance=ExtResource("2_hhs6u")]
+[node name="GameManager" parent="." unique_id=1258145920 instance=ExtResource("2_hhs6u")]
 unique_name_in_owner = true
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1082694798]
 anchor_mode = 0
 script = ExtResource("3_j7wsq")
 
-[node name="Grid" parent="." instance=ExtResource("2_2ufes")]
+[node name="Grid" parent="." unique_id=624268880 instance=ExtResource("2_2ufes")]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -36,9 +36,9 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(4, 4)
 
-[node name="GameTimer" type="Timer" parent="."]
+[node name="GameTimer" type="Timer" parent="." unique_id=319400631]
 
-[node name="Clock" type="HBoxContainer" parent="."]
+[node name="Clock" type="HBoxContainer" parent="." unique_id=1757670546]
 offset_left = 20.0
 offset_top = 10.0
 offset_right = 128.0
@@ -46,22 +46,22 @@ offset_bottom = 50.0
 theme_override_constants/separation = 4
 alignment = 2
 
-[node name="Label" type="Label" parent="Clock"]
+[node name="Label" type="Label" parent="Clock" unique_id=1294544762]
 layout_mode = 2
 size_flags_vertical = 1
 theme = ExtResource("5_jkv2x")
 text = "TIME: "
 
-[node name="Counter3" parent="Clock" instance=ExtResource("14_a8y0u")]
+[node name="Counter3" parent="Clock" unique_id=1344753921 instance=ExtResource("14_a8y0u")]
 layout_mode = 2
 
-[node name="Counter2" parent="Clock" instance=ExtResource("14_a8y0u")]
+[node name="Counter2" parent="Clock" unique_id=1058296844 instance=ExtResource("14_a8y0u")]
 layout_mode = 2
 
-[node name="Counter" parent="Clock" instance=ExtResource("14_a8y0u")]
+[node name="Counter" parent="Clock" unique_id=1189528701 instance=ExtResource("14_a8y0u")]
 layout_mode = 2
 
-[node name="Minecounter" type="HBoxContainer" parent="."]
+[node name="Minecounter" type="HBoxContainer" parent="." unique_id=1401212847]
 offset_left = 10.0
 offset_top = 40.0
 offset_right = 118.0
@@ -69,22 +69,22 @@ offset_bottom = 80.0
 theme_override_constants/separation = 4
 alignment = 2
 
-[node name="Label" type="Label" parent="Minecounter"]
+[node name="Label" type="Label" parent="Minecounter" unique_id=947226527]
 layout_mode = 2
 size_flags_vertical = 1
 theme = ExtResource("5_jkv2x")
 text = "MINES: "
 
-[node name="MCounter3" parent="Minecounter" instance=ExtResource("14_a8y0u")]
+[node name="MCounter3" parent="Minecounter" unique_id=1298730274 instance=ExtResource("14_a8y0u")]
 layout_mode = 2
 
-[node name="MCounter2" parent="Minecounter" instance=ExtResource("14_a8y0u")]
+[node name="MCounter2" parent="Minecounter" unique_id=932264574 instance=ExtResource("14_a8y0u")]
 layout_mode = 2
 
-[node name="MCounter" parent="Minecounter" instance=ExtResource("14_a8y0u")]
+[node name="MCounter" parent="Minecounter" unique_id=147947300 instance=ExtResource("14_a8y0u")]
 layout_mode = 2
 
-[node name="MenuBackground" type="ColorRect" parent="."]
+[node name="MenuBackground" type="ColorRect" parent="." unique_id=396586779]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -92,7 +92,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.411765, 0.309804, 0.384314, 1)
 
-[node name="GameMenu" parent="." instance=ExtResource("6_hj6cu")]
+[node name="GameMenu" parent="." unique_id=2077206910 instance=ExtResource("6_hj6cu")]
 visible = false
 anchors_preset = 8
 anchor_left = 0.5
@@ -105,7 +105,7 @@ offset_right = -16.0
 offset_bottom = -20.0
 scale = Vector2(4, 4)
 
-[node name="CustomGameMenu" parent="." instance=ExtResource("6_dxa2y")]
+[node name="CustomGameMenu" parent="." unique_id=413670403 instance=ExtResource("6_dxa2y")]
 custom_minimum_size = Vector2(1.11, 0)
 anchors_preset = 8
 anchor_left = 0.5
@@ -117,7 +117,7 @@ offset_top = -80.0
 offset_right = 83.955
 offset_bottom = -80.0
 
-[node name="MainMenu" parent="." instance=ExtResource("7_iqnps")]
+[node name="MainMenu" parent="." unique_id=1873675908 instance=ExtResource("7_iqnps")]
 anchors_preset = -1
 anchor_left = 0.5
 anchor_top = 0.5
@@ -129,7 +129,7 @@ offset_right = -160.0
 offset_bottom = -90.0
 scale = Vector2(4, 4)
 
-[node name="WinScreen" type="TextureRect" parent="."]
+[node name="WinScreen" type="TextureRect" parent="." unique_id=1996743953]
 visible = false
 z_index = 49
 anchors_preset = 8
@@ -145,7 +145,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_rm5ux")
 
-[node name="GameOver" parent="." instance=ExtResource("7_pcgwo")]
+[node name="GameOver" parent="." unique_id=1625428567 instance=ExtResource("7_pcgwo")]
 visible = false
 z_index = 50
 anchors_preset = 8
@@ -158,23 +158,23 @@ offset_top = -180.0
 offset_right = -160.0
 offset_bottom = -90.0
 
-[node name="RecursiveTimer" type="Timer" parent="."]
+[node name="RecursiveTimer" type="Timer" parent="." unique_id=1017766321]
 
-[node name="ClickSound" type="AudioStreamPlayer" parent="."]
+[node name="ClickSound" type="AudioStreamPlayer" parent="." unique_id=1348938350]
 stream = ExtResource("9_mc5gx")
 volume_db = -5.0
 max_polyphony = 5
 
-[node name="ClearSound" type="AudioStreamPlayer" parent="."]
+[node name="ClearSound" type="AudioStreamPlayer" parent="." unique_id=572912251]
 stream = ExtResource("10_e1lrd")
 volume_db = -6.559
 max_polyphony = 20
 
-[node name="ExplosionSound" type="AudioStreamPlayer" parent="."]
+[node name="ExplosionSound" type="AudioStreamPlayer" parent="." unique_id=525141371]
 stream = ExtResource("11_npotk")
 max_polyphony = 20
 
-[node name="MusicManager" parent="." instance=ExtResource("11_8xp4x")]
+[node name="MusicManager" parent="." unique_id=569602692 instance=ExtResource("11_8xp4x")]
 
 [connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]
 [connection signal="carry" from="Clock/Counter2" to="." method="_on_counter_2_carry"]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=86 format=3 uid="uid://cucj0lwh3vwfu"]
+[gd_scene format=3 uid="uid://cucj0lwh3vwfu"]
 
 [ext_resource type="Script" uid="uid://cthv3h0qi3ckg" path="res://scripts/counter.gd" id="1_yttel"]
 [ext_resource type="Texture2D" uid="uid://c0xeyqxd17xt6" path="res://assets/images/timer_sprites.png" id="9_u6cvs"]
@@ -580,12 +580,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_51tad")
 }],
-"loop": false,
+"loop": 0,
 "name": &"default",
 "speed": 24.0
 }]
 
-[node name="Counter" type="Control"]
+[node name="Counter" type="Control" unique_id=570729885]
 custom_minimum_size = Vector2(16, 22)
 layout_mode = 3
 anchors_preset = 0
@@ -593,7 +593,7 @@ offset_right = 16.0
 offset_bottom = 22.0
 script = ExtResource("1_yttel")
 
-[node name="Flipper" type="AnimatedSprite2D" parent="."]
+[node name="Flipper" type="AnimatedSprite2D" parent="." unique_id=422723716]
 sprite_frames = SubResource("SpriteFrames_rn2ui")
 centered = false
 

@@ -1,10 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://7kunf6aab2ry"]
+[gd_scene format=3 uid="uid://7kunf6aab2ry"]
 
 [ext_resource type="Texture2D" uid="uid://7pocc5p7iy12" path="res://assets/images/titlescreen.png" id="1_cht3p"]
 [ext_resource type="Script" uid="uid://bk8agt3i2xu8k" path="res://scripts/main_menu.gd" id="1_hsxq2"]
 [ext_resource type="Theme" uid="uid://bjwqc15mcbumy" path="res://my_theme.tres" id="3_bqqt6"]
 
-[node name="MainMenu" type="Control"]
+[node name="MainMenu" type="Control" unique_id=672705748]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 160.0
@@ -13,7 +13,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_hsxq2")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1243218820]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,15 +23,14 @@ grow_vertical = 2
 texture = ExtResource("1_cht3p")
 expand_mode = 1
 
-[node name="Control" type="Control" parent="."]
-layout_mode = 3
+[node name="Control" type="Control" parent="." unique_id=2095088692]
 anchors_preset = 0
 offset_top = 43.0
 offset_right = 159.0
 offset_bottom = 89.0
 theme = ExtResource("3_bqqt6")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1001891108]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -49,29 +48,29 @@ size_flags_vertical = 4
 theme_override_constants/separation = 1
 alignment = 1
 
-[node name="Play" type="Button" parent="Control/VBoxContainer"]
+[node name="Play" type="Button" parent="Control/VBoxContainer" unique_id=1371102468]
 layout_mode = 2
 focus_mode = 0
 text = "PLAY"
 
-[node name="Leaderboard" type="Button" parent="Control/VBoxContainer"]
+[node name="Leaderboard" type="Button" parent="Control/VBoxContainer" unique_id=2050703211]
 layout_mode = 2
 focus_mode = 0
 disabled = true
 text = "LEADERBOARD"
 
-[node name="Settings" type="Button" parent="Control/VBoxContainer"]
+[node name="Settings" type="Button" parent="Control/VBoxContainer" unique_id=1874184475]
 layout_mode = 2
 focus_mode = 0
 disabled = true
 text = "SETTINGS"
 
-[node name="Exit" type="Button" parent="Control/VBoxContainer"]
+[node name="Exit" type="Button" parent="Control/VBoxContainer" unique_id=649473054]
 layout_mode = 2
 focus_mode = 0
 text = "EXIT TO DESKTOP"
 
-[node name="LinkVersion" type="Label" parent="."]
+[node name="LinkVersion" type="Label" parent="." unique_id=350548853]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 29.0
@@ -87,12 +86,13 @@ text = "https://github.com/marleysudbury/minesweeper-godot
 
 PRE-RELEASE VERSION"
 
-[node name="Credits" type="Label" parent="."]
+[node name="Credits" type="Label" parent="." unique_id=801188117]
+custom_maximum_size = Vector2(70.84, 100)
 layout_mode = 0
 offset_left = 4.0
 offset_top = 67.0
 offset_right = 74.0
-offset_bottom = 115.0
+offset_bottom = 106.0
 scale = Vector2(0.5, 0.5)
 theme = ExtResource("3_bqqt6")
 theme_override_colors/font_color = Color(0.827451, 0.392157, 0.498039, 1)
@@ -103,12 +103,13 @@ text = "DEVELOPER: Marley Sudbury
 THANKS TO: https://yal.cc/tools/pixel-font/"
 autowrap_mode = 2
 
-[node name="Warning" type="Label" parent="."]
+[node name="Warning" type="Label" parent="." unique_id=634300711]
+custom_maximum_size = Vector2(60, 30)
 layout_mode = 0
 offset_left = 114.0
 offset_top = 60.0
-offset_right = 168.0
-offset_bottom = 90.0
+offset_right = 174.0
+offset_bottom = 82.0
 scale = Vector2(0.5, 0.5)
 theme = ExtResource("3_bqqt6")
 theme_override_colors/font_color = Color(0.827451, 0.392157, 0.498039, 1)

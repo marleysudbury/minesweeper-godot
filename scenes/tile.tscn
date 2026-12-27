@@ -1,4 +1,4 @@
-[gd_scene load_steps=75 format=3 uid="uid://casc3bwe3hcqu"]
+[gd_scene format=3 uid="uid://casc3bwe3hcqu"]
 
 [ext_resource type="Texture2D" uid="uid://cnqn2u7rlpwvx" path="res://assets/new_compressed_texture_2d.tres" id="1_4kuka"]
 [ext_resource type="Script" uid="uid://dcn2etau0n3jj" path="res://scripts/tile.gd" id="1_h8mye"]
@@ -51,7 +51,7 @@ region = Rect2(48, 48, 16, 16)
 [sub_resource type="SpriteFrames" id="SpriteFrames_e2tf2"]
 animations = [{
 "frames": [],
-"loop": true,
+"loop": 1,
 "name": &"0",
 "speed": 5.0
 }, {
@@ -59,7 +59,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_l38ya")
 }],
-"loop": true,
+"loop": 1,
 "name": &"1",
 "speed": 5.0
 }, {
@@ -67,7 +67,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lek58")
 }],
-"loop": true,
+"loop": 1,
 "name": &"2",
 "speed": 5.0
 }, {
@@ -75,7 +75,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_cuekr")
 }],
-"loop": true,
+"loop": 1,
 "name": &"3",
 "speed": 5.0
 }, {
@@ -83,7 +83,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_53b7l")
 }],
-"loop": true,
+"loop": 1,
 "name": &"4",
 "speed": 5.0
 }, {
@@ -91,7 +91,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_keqbh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"5",
 "speed": 5.0
 }, {
@@ -99,7 +99,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_op5v0")
 }],
-"loop": true,
+"loop": 1,
 "name": &"6",
 "speed": 5.0
 }, {
@@ -107,7 +107,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_aehp3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"7",
 "speed": 5.0
 }, {
@@ -115,7 +115,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_rkr5e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"8",
 "speed": 5.0
 }]
@@ -228,7 +228,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_h5mdq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"waving",
 "speed": 3.0
 }]
@@ -339,7 +339,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lobjn")
 }],
-"loop": false,
+"loop": 0,
 "name": &"0",
 "speed": 10.0
 }, {
@@ -371,7 +371,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ngdtx")
 }],
-"loop": false,
+"loop": 0,
 "name": &"1",
 "speed": 10.0
 }]
@@ -510,7 +510,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_g84cs")
 }],
-"loop": false,
+"loop": 0,
 "name": &"big_explosion",
 "speed": 10.0
 }, {
@@ -545,71 +545,69 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_imuay")
 }],
-"loop": false,
+"loop": 0,
 "name": &"small_explosion",
 "speed": 10.0
 }]
 
-[node name="Tile" type="Node2D"]
+[node name="Tile" type="Node2D" unique_id=908462763]
 script = ExtResource("1_h8mye")
 
-[node name="ClearTexture" type="TextureRect" parent="."]
+[node name="ClearTexture" type="TextureRect" parent="." unique_id=743980729]
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_csawf")
 
-[node name="ExplosionTexture" type="TextureRect" parent="."]
+[node name="ExplosionTexture" type="TextureRect" parent="." unique_id=1487056277]
 visible = false
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_ettc8")
 
-[node name="NumberTexture" type="AnimatedSprite2D" parent="."]
+[node name="NumberTexture" type="AnimatedSprite2D" parent="." unique_id=295756872]
 sprite_frames = SubResource("SpriteFrames_e2tf2")
 animation = &"6"
 centered = false
 
-[node name="MineTexture" type="TextureRect" parent="."]
+[node name="MineTexture" type="TextureRect" parent="." unique_id=370260489]
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_e10fg")
 
-[node name="TileTexture" type="TextureRect" parent="."]
+[node name="TileTexture" type="TextureRect" parent="." unique_id=1387801745]
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_5maxo")
 
-[node name="ClickTexture" type="TextureRect" parent="."]
+[node name="ClickTexture" type="TextureRect" parent="." unique_id=134189917]
 visible = false
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_bbyev")
 
-[node name="ClickAnimation" type="AnimationPlayer" parent="ClickTexture"]
-libraries = {
-&"": SubResource("AnimationLibrary_d74st")
-}
+[node name="ClickAnimation" type="AnimationPlayer" parent="ClickTexture" unique_id=1580248610]
+libraries/ = SubResource("AnimationLibrary_d74st")
 
-[node name="QuestionTexture" type="TextureRect" parent="."]
+[node name="QuestionTexture" type="TextureRect" parent="." unique_id=1276600101]
 visible = false
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_mdmdr")
 
-[node name="FlagTexture" type="AnimatedSprite2D" parent="."]
+[node name="FlagTexture" type="AnimatedSprite2D" parent="." unique_id=1478756149]
 visible = false
 sprite_frames = SubResource("SpriteFrames_3yrmu")
 animation = &"waving"
 autoplay = "waving"
 centered = false
 
-[node name="WrongFlag" type="TextureRect" parent="."]
+[node name="WrongFlag" type="TextureRect" parent="." unique_id=764076850]
 visible = false
 offset_right = 16.0
 offset_bottom = 16.0
 texture = SubResource("AtlasTexture_p8p7n")
 
-[node name="DestroyedTile" type="AnimatedSprite2D" parent="."]
+[node name="DestroyedTile" type="AnimatedSprite2D" parent="." unique_id=1973355464]
 visible = false
 z_index = 5
 sprite_frames = SubResource("SpriteFrames_86f66")
@@ -617,7 +615,7 @@ animation = &"1"
 centered = false
 offset = Vector2(-8, -8)
 
-[node name="ExplosionAnimation" type="AnimatedSprite2D" parent="."]
+[node name="ExplosionAnimation" type="AnimatedSprite2D" parent="." unique_id=189643628]
 visible = false
 z_index = 10
 y_sort_enabled = true
@@ -626,7 +624,7 @@ animation = &"big_explosion"
 centered = false
 offset = Vector2(-24, -24)
 
-[node name="ExplosionTimer" type="Timer" parent="."]
+[node name="ExplosionTimer" type="Timer" parent="." unique_id=1676516630]
 one_shot = true
 
 [connection signal="animation_finished" from="DestroyedTile" to="." method="_on_destroyed_tile_animation_finished"]

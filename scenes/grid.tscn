@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://kukoxby030re"]
+[gd_scene format=3 uid="uid://kukoxby030re"]
 
 [ext_resource type="Script" uid="uid://d2oa743ila02q" path="res://scripts/grid.gd" id="1_4u5ks"]
 
-[node name="Grid" type="Control"]
+[node name="Grid" type="Control" unique_id=2016720551]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_4u5ks")

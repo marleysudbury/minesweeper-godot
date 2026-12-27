@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://dehhu5my5yk02"]
+[gd_scene format=3 uid="uid://dehhu5my5yk02"]
 
 [ext_resource type="AudioStream" uid="uid://cu4fp6qqd04o6" path="res://assets/sounds/music.mp3" id="1_hjbeq"]
 [ext_resource type="AudioStream" uid="uid://brgpjltye3iok" path="res://assets/sounds/win.mp3" id="2_vb5u8"]
@@ -106,21 +106,18 @@ _data = {
 &"Win": SubResource("Animation_0gy8x")
 }
 
-[node name="MusicManager" type="Node"]
+[node name="MusicManager" type="Node" unique_id=1304331925]
 
-[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=110155076]
 stream = ExtResource("1_hjbeq")
 volume_db = -16.0
-autoplay = true
 
-[node name="WinMusic" type="AudioStreamPlayer" parent="."]
+[node name="WinMusic" type="AudioStreamPlayer" parent="." unique_id=1763451137]
 stream = ExtResource("2_vb5u8")
 volume_db = -5.0
 
-[node name="LoseMusic" type="AudioStreamPlayer" parent="."]
+[node name="LoseMusic" type="AudioStreamPlayer" parent="." unique_id=473057733]
 stream = ExtResource("3_3mnr4")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_c7jak")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1049478965]
+libraries/ = SubResource("AnimationLibrary_c7jak")

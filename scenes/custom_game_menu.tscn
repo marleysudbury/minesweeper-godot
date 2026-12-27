@@ -1,8 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://1ovx42mdaudq"]
+[gd_scene format=3 uid="uid://1ovx42mdaudq"]
 
 [ext_resource type="Theme" uid="uid://bjwqc15mcbumy" path="res://my_theme.tres" id="1_wilx1"]
+[ext_resource type="Script" uid="uid://ckgslesb80d73" path="res://scripts/custom_game_menu.gd" id="2_guxhl"]
+[ext_resource type="PackedScene" uid="uid://brs3cgf78kvul" path="res://scenes/value_bar.tscn" id="3_gjtjx"]
 
-[node name="CustomGameMenu" type="Control"]
+[node name="CustomGameMenu" type="Control" unique_id=1317633974]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

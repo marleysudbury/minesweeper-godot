@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=13 format=3 uid="uid://bjwqc15mcbumy"]
+[gd_resource type="Theme" format=3 uid="uid://bjwqc15mcbumy"]
 
 [ext_resource type="FontFile" uid="uid://cuocfvbh8x6m3" path="res://assets/fonts/my_font.ttf" id="1_djh02"]
 [ext_resource type="Texture2D" uid="uid://n1wnx34y4it1" path="res://assets/images/Box.png" id="2_hduts"]
