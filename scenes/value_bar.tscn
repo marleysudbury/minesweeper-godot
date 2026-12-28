@@ -4,35 +4,52 @@
 
 [node name="ValueBar" type="Control" unique_id=2094898567]
 propagate_maximum_size = true
+clip_contents = true
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 script = ExtResource("1_s7myu")
 
-[node name="Stack" type="VBoxContainer" parent="." unique_id=1046567748]
-layout_mode = 0
-offset_right = 167.0
-offset_bottom = 70.0
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2019002359]
+layout_mode = 1
+offset_right = 99.0
+offset_bottom = 47.0
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
 
-[node name="Label" type="Label" parent="Stack" unique_id=468695934]
+[node name="Stack" type="VBoxContainer" parent="MarginContainer" unique_id=1046567748]
+clip_contents = true
 layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Stack" unique_id=468695934]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_font_sizes/font_size = 8
 text = "Example"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Stack" unique_id=399077676]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Stack" unique_id=399077676]
+clip_contents = true
 layout_mode = 2
+size_flags_vertical = 10
 
-[node name="HSlider" type="HSlider" parent="Stack/HBoxContainer" unique_id=347325574]
+[node name="HSlider" type="HSlider" parent="MarginContainer/Stack/HBoxContainer" unique_id=347325574]
 layout_mode = 2
-size_flags_horizontal = 19
+size_flags_horizontal = 3
+size_flags_vertical = 1
 
-[node name="SpinBox" type="SpinBox" parent="Stack/HBoxContainer" unique_id=1503395048]
-custom_maximum_size = Vector2(200, -1)
+[node name="SpinBox" type="SpinBox" parent="MarginContainer/Stack/HBoxContainer" unique_id=1503395048]
+propagate_maximum_size = true
 clip_contents = true
 layout_mode = 2
 size_flags_horizontal = 8
+size_flags_vertical = 17
 
-[connection signal="value_changed" from="Stack/HBoxContainer/HSlider" to="." method="_on_h_slider_value_changed"]
-[connection signal="value_changed" from="Stack/HBoxContainer/SpinBox" to="." method="_on_spin_box_value_changed"]
+[connection signal="value_changed" from="MarginContainer/Stack/HBoxContainer/HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/Stack/HBoxContainer/SpinBox" to="." method="_on_spin_box_value_changed"]

@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://cc33cyefstld5" path="res://assets/images/Box_hover.png" id="2_kiwll"]
 [ext_resource type="Texture2D" uid="uid://8mjsi75pvqac" path="res://assets/images/Box-disabled.png" id="2_wncaf"]
 [ext_resource type="Texture2D" uid="uid://6mk37dvfyn6g" path="res://assets/images/Box_press.png" id="3_hduts"]
+[ext_resource type="Texture2D" uid="uid://yisew2vw76l3" path="res://assets/images/LineEdit_StyleBox.png" id="6_5r20o"]
+[ext_resource type="Texture2D" uid="uid://rdp473yfwdu8" path="res://assets/images/SpinBox_Arrow.png" id="7_6udjo"]
 
 [sub_resource type="FontVariation" id="FontVariation_kiwll"]
 base_font = ExtResource("1_djh02")
@@ -46,6 +48,25 @@ texture_margin_top = 2.0
 texture_margin_right = 2.0
 texture_margin_bottom = 2.0
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jkv2x"]
+texture = ExtResource("6_5r20o")
+texture_margin_left = 1.0
+texture_margin_top = 1.0
+texture_margin_right = 1.0
+texture_margin_bottom = 1.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ysjcv"]
+atlas = ExtResource("7_6udjo")
+region = Rect2(0, 5, 5, 5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6udjo"]
+atlas = ExtResource("7_6udjo")
+region = Rect2(15, 5, 5, 5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odnj2"]
+atlas = ExtResource("7_6udjo")
+region = Rect2(0, 0, 5, 5)
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x46cw"]
 texture = ExtResource("3_hduts")
 texture_margin_left = 2.0
@@ -70,9 +91,17 @@ Button/styles/pressed = SubResource("StyleBoxTexture_kiwll")
 Label/fonts/font = ExtResource("1_djh02")
 LineEdit/colors/caret_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
 LineEdit/constants/minimum_character_width = 2
+LineEdit/font_sizes/font_size = 8
+LineEdit/fonts/font = ExtResource("1_djh02")
+LineEdit/styles/normal = SubResource("StyleBoxTexture_jkv2x")
+SpinBox/icons/down = SubResource("AtlasTexture_ysjcv")
+SpinBox/icons/down_disabled = SubResource("AtlasTexture_6udjo")
+SpinBox/icons/up = SubResource("AtlasTexture_odnj2")
+SpinBox/styles/field_and_buttons_separator = null
 TextEdit/colors/caret_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
 TextEdit/colors/font_color = Color(0.588235, 0.423529, 0.423529, 1)
 TextEdit/colors/font_placeholder_color = Color(0.780392, 0.862745, 0.815686, 1)
 TextEdit/constants/caret_width = 2
+TextEdit/font_sizes/font_size = 8
 TextEdit/fonts/font = ExtResource("1_djh02")
 TextEdit/styles/normal = SubResource("StyleBoxTexture_x46cw")

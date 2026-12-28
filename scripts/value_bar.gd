@@ -10,9 +10,9 @@ var spinner
 
 @export var label : String:
 	set(value):
-		$Stack/Label.text = value
+		$MarginContainer/Stack/Label.text = value
 	get():
-		return $Stack/Label.text
+		return $MarginContainer/Stack/Label.text
 
 func set_minimum(new_value: float) -> void:
 	minimum = new_value
@@ -32,8 +32,8 @@ func set_value(new_value: float) -> void:
 		value_changed.emit(new_value)
 
 func _ready():
-	slider = $Stack/HBoxContainer/HSlider
-	spinner = $Stack/HBoxContainer/SpinBox
+	slider = $MarginContainer/Stack/HBoxContainer/HSlider
+	spinner = $MarginContainer/Stack/HBoxContainer/SpinBox
 	
 	set_minimum(minimum)
 	set_maximum(maximum)

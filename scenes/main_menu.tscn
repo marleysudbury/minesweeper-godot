@@ -7,21 +7,14 @@
 [node name="MainMenu" type="Control" unique_id=672705748]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 160.0
-offset_bottom = 90.0
-grow_horizontal = 2
-grow_vertical = 2
 script = ExtResource("1_hsxq2")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1243218820]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+scale = Vector2(0.25, 0.25)
 texture = ExtResource("1_cht3p")
-expand_mode = 1
 
 [node name="Control" type="Control" parent="." unique_id=2095088692]
 anchors_preset = 0
@@ -30,55 +23,19 @@ offset_right = 159.0
 offset_bottom = 89.0
 theme = ExtResource("3_bqqt6")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1001891108]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=261664105]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -31.5
-offset_top = -19.5
-offset_right = 31.5
-offset_bottom = 19.5
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-theme_override_constants/separation = 1
-alignment = 1
-
-[node name="Play" type="Button" parent="Control/VBoxContainer" unique_id=1371102468]
-layout_mode = 2
-focus_mode = 0
-text = "PLAY"
-
-[node name="Leaderboard" type="Button" parent="Control/VBoxContainer" unique_id=2050703211]
-layout_mode = 2
-focus_mode = 0
-disabled = true
-text = "LEADERBOARD"
-
-[node name="Settings" type="Button" parent="Control/VBoxContainer" unique_id=1874184475]
-layout_mode = 2
-focus_mode = 0
-disabled = true
-text = "SETTINGS"
-
-[node name="Exit" type="Button" parent="Control/VBoxContainer" unique_id=649473054]
-layout_mode = 2
-focus_mode = 0
-text = "EXIT TO DESKTOP"
-
-[node name="LinkVersion" type="Label" parent="." unique_id=350548853]
-layout_mode = 0
-offset_left = 18.0
-offset_top = 29.0
-offset_right = 214.0
-offset_bottom = 52.0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 226.0
+offset_bottom = 95.0
 scale = Vector2(0.5, 0.5)
+
+[node name="LinkVersion" type="Label" parent="VBoxContainer" unique_id=350548853]
+layout_mode = 2
+offset_transform_enabled = true
 theme = ExtResource("3_bqqt6")
-theme_override_colors/font_color = Color(0.827451, 0.392157, 0.498039, 1)
+theme_override_colors/font_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
 theme_override_constants/line_spacing = -1
 theme_override_constants/paragraph_spacing = -2
 theme_override_font_sizes/font_size = 8
@@ -86,16 +43,15 @@ text = "https://github.com/marleysudbury/minesweeper-godot
 
 PRE-RELEASE VERSION"
 
-[node name="Credits" type="Label" parent="." unique_id=801188117]
-custom_maximum_size = Vector2(70.84, 100)
-layout_mode = 0
-offset_left = 4.0
-offset_top = 67.0
-offset_right = 74.0
-offset_bottom = 106.0
-scale = Vector2(0.5, 0.5)
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=661837556]
+layout_mode = 2
+
+[node name="Credits" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=801188117]
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+size_flags_horizontal = 3
 theme = ExtResource("3_bqqt6")
-theme_override_colors/font_color = Color(0.827451, 0.392157, 0.498039, 1)
+theme_override_colors/font_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
 theme_override_constants/line_spacing = -1
 theme_override_constants/paragraph_spacing = 3
 theme_override_font_sizes/font_size = 8
@@ -103,21 +59,47 @@ text = "DEVELOPER: Marley Sudbury
 THANKS TO: https://yal.cc/tools/pixel-font/"
 autowrap_mode = 2
 
-[node name="Warning" type="Label" parent="." unique_id=634300711]
-custom_maximum_size = Vector2(60, 30)
-layout_mode = 0
-offset_left = 114.0
-offset_top = 60.0
-offset_right = 174.0
-offset_bottom = 82.0
-scale = Vector2(0.5, 0.5)
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer" unique_id=1001891108]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 theme = ExtResource("3_bqqt6")
-theme_override_colors/font_color = Color(0.827451, 0.392157, 0.498039, 1)
+theme_override_constants/separation = 1
+alignment = 1
+
+[node name="Play" type="Button" parent="VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1371102468]
+layout_mode = 2
+focus_mode = 0
+text = "PLAY"
+
+[node name="Leaderboard" type="Button" parent="VBoxContainer/HBoxContainer/VBoxContainer" unique_id=2050703211]
+layout_mode = 2
+focus_mode = 0
+disabled = true
+text = "LEADERBOARD"
+
+[node name="Settings" type="Button" parent="VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1874184475]
+layout_mode = 2
+focus_mode = 0
+disabled = true
+text = "SETTINGS"
+
+[node name="Exit" type="Button" parent="VBoxContainer/HBoxContainer/VBoxContainer" unique_id=649473054]
+layout_mode = 2
+focus_mode = 0
+text = "EXIT TO DESKTOP"
+
+[node name="Warning" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=634300711]
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("3_bqqt6")
+theme_override_colors/font_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
 theme_override_constants/line_spacing = -1
 theme_override_constants/paragraph_spacing = 3
 theme_override_font_sizes/font_size = 8
 text = "*LEADERBOARD and SETTINGS coming soon!*"
 autowrap_mode = 2
 
-[connection signal="pressed" from="Control/VBoxContainer/Play" to="." method="_on_play_pressed"]
-[connection signal="pressed" from="Control/VBoxContainer/Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/VBoxContainer/Exit" to="." method="_on_exit_pressed"]
